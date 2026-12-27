@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Telangana Heritage Passport</title>
+    <meta
+      name="description"
+      content="An editorial heritage guide and interactive stamp-collector passport exploring Telangana's monuments, temples, forts, and living handloom traditions."
+    />
+    <meta property="og:title" content="Telangana Heritage Passport" />
+    <meta
+      property="og:description"
+      content="Explore Telangana's architectural and living heritage and collect six official passport stamps through the interactive quiz."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-mark" href="index.html">Telangana Heritage Passport</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html" aria-current="page">Home</a>
+          <a class="nav-link" href="explore.html">Explore</a>
+          <a class="nav-link" href="quiz.html">Stamp Quiz</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <a class="header-action" href="quiz.html#passport">
+          My Stamps <span class="count-num" data-stamp-count>0/6</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="explore.html">Explore Heritage Sites</a>
+        <a href="quiz.html">Stamp-Collector Quiz</a>
+        <a href="about.html">About the Project</a>
+        <a href="quiz.html#passport">My Stamps (<span data-stamp-count>0/6</span>)</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Editorial Cover Hero -->
+      <section class="hero-editorial">
+        <div class="container hero-grid">
+          <div class="hero-masthead">
+            <p class="hero-eyebrow">
+              <svg
+                width="20"
+                height="12"
+                viewBox="0 0 24 14"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.3"
+                aria-hidden="true"
+              >
+                <path d="M2 12 L2 7 Q12 -1 22 7 L22 12"></path>
+                <path d="M7 12 L7 8 Q12 3 17 8 L17 12"></path>
+              </svg>
+              <span>Editorial Monograph &amp; Stamp Edition</span>
+            </p>
+
+            <h1 class="hero-title">
+              A Field Passport to Telangana’s Living Heritage
+            </h1>
+
+            <p class="hero-deck">
+              Walk across eight centuries of Deccan masonry, Kakatiya basalt
+              sculpture, acoustic hill forts, and double-ikat silk looms. Read
+              each archival dossier, then answer the heritage quiz to ink six
+              regional stamps into your personal passport booklet.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="quiz.html">Start Stamp Quiz</a>
+              <a class="btn btn-secondary" href="explore.html">Browse All Sites</a>
+            </div>
+
+            <div class="hero-credits-inline" aria-label="Project credits">
+              <span>CMR School, Kundapally</span>
+              <span class="divider-mark" aria-hidden="true">&times;</span>
+              <span>Powered by <a href="https://oroindia.com" target="_blank" rel="noopener noreferrer">Oroindia.com</a></span>
+            </div>
+          </div>
+
+          <figure class="hero-plate">
+            <div class="hero-plate-inner">
+              <img
+                src="images/charminar.jpg"
+                alt="Early morning architectural view of Charminar monument in Hyderabad, Telangana"
+                width="1200"
+                height="900"
+              />
+            </div>
+            <figcaption class="plate-caption">
+              <span>Plate 01 · <em>Charminar, Hyderabad (1591)</em></span>
+              <span class="mono-code">TS-01</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Live Passport Progress Ribbon -->
+      <section class="passport-ribbon" aria-label="Passport stamp progress">
+        <div class="container ribbon-layout">
+          <div class="ribbon-summary">
+            <p class="ribbon-title">Your Stamp Folio</p>
+            <p class="ribbon-sub">
+              <span data-stamp-count>0/6</span> heritage seals collected
+            </p>
+          </div>
+
+          <div class="ribbon-slots" id="home-ribbon-slots">
+            <!-- Populated dynamically by script.js with live localStorage state -->
+            <a class="mini-stamp-slot" href="quiz.html#ts-01">
+              <span class="mini-stamp-circle">01</span>
+              <span class="mini-stamp-label">Charminar</span>
+            </a>
+            <a class="mini-stamp-slot" href="quiz.html#ts-02">
+              <span class="mini-stamp-circle">02</span>
+              <span class="mini-stamp-label">Ramappa</span>
+            </a>
+            <a class="mini-stamp-slot" href="quiz.html#ts-03">
+              <span class="mini-stamp-circle">03</span>
+              <span class="mini-stamp-label">Golconda</span>
+            </a>
+            <a class="mini-stamp-slot" href="quiz.html#ts-04">
+              <span class="mini-stamp-circle">04</span>
+              <span class="mini-stamp-label">Warangal</span>
+            </a>
+            <a class="mini-stamp-slot" href="quiz.html#ts-05">
+              <span class="mini-stamp-circle">05</span>
+              <span class="mini-stamp-label">1000 Pillar</span>
+            </a>
+            <a class="mini-stamp-slot" href="quiz.html#ts-06">
+              <span class="mini-stamp-circle">06</span>
+              <span class="mini-stamp-label">Pochampally</span>
+            </a>
+          </div>
+
+          <a class="btn-ghost" href="quiz.html#passport">Open Passport &rarr;</a>
+        </div>
+      </section>
+
+      <!-- 3-Tier Editorial Highlights -->
+      <section class="section-band">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-head-copy">
+              <p class="meta-kicker">Curated Highlights</p>
+              <h2>Stone, Arch, and Loom Across the Deccan</h2>
+              <p>
+                Begin with three landmark folios spanning the Kakatiya
+                heartland and Qutb Shahi capital, each paired with a collectible
+                passport seal.
+              </p>
+            </div>
+            <a class="btn-ghost" href="explore.html">View all 8 sites &rarr;</a>
+          </div>
+
+          <div class="editorial-trio">
+            <article class="lead-feature reveal">
+              <a href="explore.html?site=ts-02" class="lead-feature-media">
+                <img
+                  src="images/ramappa.jpg"
+                  alt="Ramappa Rudreshwara Temple in Mulugu with sculpted black basalt pillars and tiered brick spire"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="lead-feature-body">
+                <div class="meta-line">
+                  <span>Mulugu District</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>1213 CE</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Kakatiya Dynasty</span>
+                </div>
+                <h3>
+                  <a href="explore.html?site=ts-02"
+                    >Ramappa Temple (Rudreshwara)</a
+                  >
+                </h3>
+                <p>
+                  Engineered on a star-shaped sandbox foundation to cushion
+                  seismic tremors and crowned with lightweight porous bricks,
+                  Ramappa remains Telangana’s sole monument named after its
+                  master sculptor. Inscribed as a UNESCO World Heritage Site in
+                  2021.
+                </p>
+                <div class="site-card-foot">
+                  <span class="mono-code">STAMP TS-02</span>
+                  <a class="btn-ghost" href="explore.html?site=ts-02"
+                    >Read Dossier &rarr;</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <div class="secondary-stack">
+              <article class="secondary-card reveal reveal-delay-1">
+                <a href="explore.html?site=ts-04" class="secondary-card-media">
+                  <img
+                    src="images/warangal-torana.jpg"
+                    alt="Kakatiya Kala Thoranam sculpted stone gateway arch at Warangal Fort"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                  />
+                </a>
+                <div class="secondary-card-body">
+                  <div class="meta-line">
+                    <span>Warangal</span>
+                    <span class="sep" aria-hidden="true">·</span>
+                    <span>12th–13th C.</span>
+                  </div>
+                  <h3>
+                    <a href="explore.html?site=ts-04">Kakatiya Kala Thoranam</a>
+                  </h3>
+                  <p>
+                    Four monumental stone gateways carved from single granite
+                    blocks that now form the official state emblem of Telangana.
+                  </p>
+                </div>
+              </article>
+
+              <article class="secondary-card reveal reveal-delay-2">
+                <a href="explore.html?site=ts-06" class="secondary-card-media">
+                  <img
+                    src="images/pochampally.jpg"
+                    alt="Artisan weaving geometric indigo and madder crimson Pochampally double-ikat silk on a traditional handloom"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                  />
+                </a>
+                <div class="secondary-card-body">
+                  <div class="meta-line">
+                    <span>Bhoodan Pochampally</span>
+                    <span class="sep" aria-hidden="true">·</span>
+                    <span>Living Craft</span>
+                  </div>
+                  <h3>
+                    <a href="explore.html?site=ts-06">Pochampally Ikat Looms</a>
+                  </h3>
+                  <p>
+                    Tie-dyed warp and weft silk threads aligned with mathematical
+                    precision before a single pass of the wooden shuttle.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Stamp-Collector Preview -->
+      <section class="section-band section-band-mineral">
+        <div class="container stamp-showcase-grid">
+          <div class="reveal">
+            <p class="meta-kicker meta-kicker-crimson">Interactive Passport</p>
+            <h2 style="font-size: clamp(1.8rem, 3vw, 2.4rem); margin-top: 8px">
+              Collect All Six Regional Ink Seals
+            </h2>
+            <p style="margin-top: 16px; max-width: 52ch; line-height: 1.75">
+              Every stamp in this passport corresponds to a landmark featured on
+              the Explore page. Answer one concise, illustrated question per
+              site to press its seal onto your booklet—saved automatically in
+              your browser so you can return anytime or print your completed
+              folio.
+            </p>
+            <div class="heritage-rule" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 14"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.3"
+              >
+                <polygon points="12,1 22,7 12,13 2,7"></polygon>
+              </svg>
+            </div>
+            <div class="meta-line" style="margin-bottom: 24px">
+              <span>6 Illustrated Questions</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>Instant Historical Notes</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>Printable Completion Certificate</span>
+            </div>
+            <a class="btn btn-crimson" href="quiz.html"
+              >Open the Stamp Quiz</a
+            >
+          </div>
+
+          <div
+            class="passport-spread-preview reveal reveal-delay-1"
+            id="home-stamp-preview"
+            aria-label="Preview of the six Telangana heritage stamps"
+          >
+            <!-- Updated dynamically by script.js to show earned vs uninked seals -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Equal Co-Credits Band -->
+      <section class="credits-band" aria-label="Equal Project Credits">
+        <div class="container">
+          <div class="credits-intro reveal">
+            <p class="meta-kicker">Project Stewardship</p>
+            <h2>Published in Equal Partnership</h2>
+          </div>
+
+          <div class="credits-pair reveal reveal-delay-1">
+            <div class="credit-panel">
+              <span class="credit-role">Academic &amp; Curatorial Host</span>
+              <p class="credit-name">CMR School, Kundapally</p>
+              <p class="credit-desc">
+                Student heritage research, regional documentation, and classroom
+                passport stewardship across Telangana.
+              </p>
+            </div>
+
+            <div class="credits-divider" aria-hidden="true">
+              <span>&amp;</span>
+            </div>
+
+            <div class="credit-panel">
+              <span class="credit-role">Digital Platform Partner</span>
+              <p class="credit-name">
+                <a
+                  href="https://oroindia.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Powered by Oroindia.com</a
+                >
+              </p>
+              <p class="credit-desc">
+                Supporting open digital publishing, interactive learning, and
+                cultural storytelling initiatives by Oro.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <strong>Telangana Heritage Passport</strong>
+            <p>
+              A static editorial guide celebrating Telangana’s architectural,
+              sacred, and handloom heritage through curated dossiers and an
+              interactive stamp-collector quiz.
+            </p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore Sites</a>
+            <a href="quiz.html">Stamp Quiz</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-credits">
+          <div class="footer-equal-pair">
+            <span>CMR School, Kundapally</span>
+            <span class="footer-equal-sep" aria-hidden="true">|</span>
+            <a
+              href="https://oroindia.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Powered by Oroindia.com</a
+            >
+          </div>
+          <p class="footer-note">
+            Progress is saved locally in your browser.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

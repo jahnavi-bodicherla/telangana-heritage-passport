@@ -1,0 +1,8 @@
+{
+  "name": "Telangana Heritage Passport",
+  "description": "An editorial multi-page static heritage guide and interactive stamp-collector passport exploring Telangana's monuments, temples, forts, and living handloom traditions. Credited equally to CMR School, Kundapally and Oroindia.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

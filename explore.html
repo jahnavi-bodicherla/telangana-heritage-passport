@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Heritage Sites — Telangana Heritage Passport</title>
+    <meta
+      name="description"
+      content="Browse eight curated Telangana heritage sites including Charminar, Ramappa Temple, Golconda Fort, Warangal Fort, Thousand Pillar Temple, and Pochampally Ikat."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="explore">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-mark" href="index.html">Telangana Heritage Passport</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="explore.html" aria-current="page">Explore</a>
+          <a class="nav-link" href="quiz.html">Stamp Quiz</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <a class="header-action" href="quiz.html#passport">
+          My Stamps <span class="count-num" data-stamp-count>0/6</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="explore.html" aria-current="page">Explore Heritage Sites</a>
+        <a href="quiz.html">Stamp-Collector Quiz</a>
+        <a href="about.html">About the Project</a>
+        <a href="quiz.html#passport">My Stamps (<span data-stamp-count>0/6</span>)</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-header">
+        <div class="container page-header-grid">
+          <div>
+            <p class="meta-kicker">Archival Directory</p>
+            <h1>Explore Telangana’s Heritage Sites</h1>
+            <p>
+              Eight documented sites across royal capitals, granite hills,
+              Kakatiya temple towns, and weaving cooperatives. Select any plate
+              to open its full accession dossier, or filter by tradition below.
+            </p>
+          </div>
+          <div class="page-header-aside">
+            <span class="meta-kicker">Collected Stamps</span>
+            <strong data-stamp-count>0/6</strong>
+            <a class="btn-ghost" href="quiz.html">Collect missing stamps &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="filter-toolbar" aria-label="Filter heritage sites">
+        <div class="container toolbar-inner">
+          <div class="filter-tabs" role="tablist" aria-label="Heritage categories">
+            <button
+              type="button"
+              class="filter-btn is-active"
+              data-filter="all"
+              role="tab"
+              aria-selected="true"
+            >
+              All Sites (8)
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="architecture"
+              role="tab"
+              aria-selected="false"
+            >
+              Forts &amp; Palaces
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="sacred"
+              role="tab"
+              aria-selected="false"
+            >
+              Temples &amp; Stone
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="living"
+              role="tab"
+              aria-selected="false"
+            >
+              Craft &amp; Water
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="stamped"
+              role="tab"
+              aria-selected="false"
+            >
+              Collected Only
+            </button>
+          </div>
+
+          <div class="search-box">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+            </svg>
+            <label for="site-search" class="sr-only">Search heritage sites</label>
+            <input
+              type="search"
+              id="site-search"
+              placeholder="Search site, district, or era..."
+              autocomplete="off"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band">
+        <div class="container">
+          <div class="results-bar">
+            <span id="results-count" class="tabular">Showing 8 of 8 entries</span>
+            <span>Six entries grant interactive passport stamps</span>
+          </div>
+
+          <div class="sites-grid" id="sites-grid">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Archival Accession Detail Modal -->
+    <div
+      class="modal-backdrop"
+      id="site-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-hidden="true"
+    >
+      <div class="modal-panel">
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close"
+          aria-label="Close site dossier"
+        >
+          &times;
+        </button>
+        <div class="modal-media" id="modal-media"></div>
+        <div class="modal-content" id="modal-content"></div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <strong>Telangana Heritage Passport</strong>
+            <p>
+              Curated regional archive inviting students and travellers to
+              explore Telangana’s architectural, sacred, and textile legacy.
+            </p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore Sites</a>
+            <a href="quiz.html">Stamp Quiz</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-credits">
+          <div class="footer-equal-pair">
+            <span>CMR School, Kundapally</span>
+            <span class="footer-equal-sep" aria-hidden="true">|</span>
+            <a
+              href="https://oroindia.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Powered by Oroindia.com</a
+            >
+          </div>
+          <p class="footer-note">
+            Progress is saved locally in your browser.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

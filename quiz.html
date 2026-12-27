@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stamp-Collector Quiz — Telangana Heritage Passport</title>
+    <meta
+      name="description"
+      content="Test your knowledge of Telangana heritage across six illustrated questions to earn and print official-style passport stamps."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="quiz">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-mark" href="index.html">Telangana Heritage Passport</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="explore.html">Explore</a>
+          <a class="nav-link" href="quiz.html" aria-current="page">Stamp Quiz</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <a class="header-action" href="#passport">
+          My Stamps <span class="count-num" data-stamp-count>0/6</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Heritage Sites</a>
+        <a href="quiz.html" aria-current="page">Stamp-Collector Quiz</a>
+        <a href="about.html">About the Project</a>
+        <a href="#passport">My Stamps (<span data-stamp-count>0/6</span>)</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-header">
+        <div class="container page-header-grid">
+          <div>
+            <p class="meta-kicker meta-kicker-crimson">Interactive Passport Desk</p>
+            <h1>Stamp-Collector Quiz</h1>
+            <p>
+              Select any uninked stamp in your passport folio or work through
+              the six heritage stops in sequence. Each correct answer inks that
+              site’s seal directly into your browser passport.
+            </p>
+          </div>
+          <div class="page-header-aside">
+            <span class="meta-kicker">Passport Status</span>
+            <strong id="quiz-header-status" class="tabular">0 / 6 Stamps</strong>
+            <a class="btn-ghost" href="explore.html">Study dossiers first &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band">
+        <div class="container quiz-workspace">
+          <!-- Active Question Sheet -->
+          <div class="quiz-card" id="quiz-card" aria-live="polite">
+            <div class="quiz-progress-bar">
+              <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+            </div>
+            <div id="quiz-stage">
+              <!-- Rendered dynamically by script.js -->
+            </div>
+          </div>
+
+          <!-- Sticky Passport Folio Booklet -->
+          <aside class="passport-folio" id="passport" aria-label="Your Telangana Heritage Passport folio">
+            <div class="folio-header">
+              <p class="meta-kicker">Official Booklet</p>
+              <h2>Collected Stamps</h2>
+              <div class="folio-stats">
+                <span id="folio-count-label">0 of 6 seals inked</span>
+                <span class="mono-code">TS · EDITION</span>
+              </div>
+            </div>
+
+            <div class="folio-grid" id="folio-grid">
+              <!-- 6 Interactive stamp slots populated by script.js -->
+            </div>
+
+            <div class="folio-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="print-passport-btn"
+              >
+                Print Passport Folio
+              </button>
+
+              <button
+                type="button"
+                class="btn-ghost"
+                id="reset-trigger-btn"
+                style="align-self: center; font-size: 0.84rem"
+              >
+                Reset collected stamps
+              </button>
+
+              <div class="reset-confirm-bar" id="reset-confirm-bar">
+                <span>Clear all collected stamps from this browser?</span>
+                <div class="reset-confirm-actions">
+                  <button
+                    type="button"
+                    class="btn btn-crimson"
+                    id="reset-confirm-yes"
+                    style="min-height: 36px; padding: 6px 14px; font-size: 0.82rem"
+                  >
+                    Yes, clear stamps
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-secondary"
+                    id="reset-confirm-no"
+                    style="min-height: 36px; padding: 6px 14px; font-size: 0.82rem"
+                  >
+                    Cancel
+                  </button>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <strong>Telangana Heritage Passport</strong>
+            <p>
+              Earn regional heritage seals by testing your knowledge of
+              Telangana’s monuments, sculpture, acoustics, and living crafts.
+            </p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore Sites</a>
+            <a href="quiz.html">Stamp Quiz</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-credits">
+          <div class="footer-equal-pair">
+            <span>CMR School, Kundapally</span>
+            <span class="footer-equal-sep" aria-hidden="true">|</span>
+            <a
+              href="https://oroindia.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Powered by Oroindia.com</a
+            >
+          </div>
+          <p class="footer-note">
+            Progress is saved locally in your browser.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
